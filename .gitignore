@@ -1,0 +1,9 @@
+# Local secrets, generated databases, caches, and virtual environments.
+.env
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+vocab_quest.db
+
