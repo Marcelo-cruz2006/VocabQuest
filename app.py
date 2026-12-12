@@ -1,4 +1,6 @@
-# Vocabulary Quest - Tkinter graphical application.
+# Vocabulary Quest - python.
+# Author: Marcelo Cruz
+
 """Tkinter graphical application for the Vocabulary Quest project.
 
 Users generate vocabulary with Gemini, study examples, take a quiz, and review
